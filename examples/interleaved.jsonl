@@ -1,0 +1,5 @@
+{"id":1,"kind":"tool_call","payload":{"calls":[{"id":"step-a-1","name":"lookup","arguments":"{}"},{"id":"step-a-2","name":"summarize","arguments":"{}"}],"content":""},"meta":{"run_id":"step-a"}}
+{"id":2,"kind":"tool_call","payload":{"calls":[{"id":"step-b-1","name":"lookup","arguments":"{}"}],"content":""},"meta":{"run_id":"step-b"}}
+{"id":3,"kind":"message","payload":{"role":"user","content":"check status"},"meta":{"run_id":"step-c"}}
+{"id":4,"kind":"tool_result","payload":{"results":["ready"]},"meta":{"run_id":"step-b"}}
+{"id":5,"kind":"tool_result","payload":{"results":["ok","complete"]},"meta":{"run_id":"step-a"}}
